@@ -6,7 +6,7 @@ Repositório oficial destinado à entrega final e centralização dos Projetos I
 
 | Pasta | Equipe | Projeto |
 | :--- | :--- | :--- |
-| [`ejr-pe-t16e1-fap26pi`](./ejr-pe-t16e1-fap26pi) | Equipe 1 | *Em desenvolvimento* |
+| [`ejr-pe-t16e1-fap26pi`](./ejr-pe-t16e1-fap26pi) | Equipe 1 | SimuWatch |
 | [`ejr-pe-t16e2-fap26pi`](./ejr-pe-t16e2-fap26pi) | Equipe 2 | *Em desenvolvimento* |
 | [`ejr-pe-t16e3-fap26pi`](./ejr-pe-t16e3-fap26pi) | Equipe 3 | *Em desenvolvimento* |
 | [`ejr-pe-t16e4-fap26pi`](./ejr-pe-t16e4-fap26pi) | Equipe 4 | *Em desenvolvimento* |
